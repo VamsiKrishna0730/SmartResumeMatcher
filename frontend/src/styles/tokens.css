@@ -1,0 +1,173 @@
+:root,
+[data-theme="lavender-cloud"],
+.lavender-cloud {
+  color-scheme: light;
+
+  --bg-canvas: #f4f6fb;
+  --bg-secondary: #eef1f8;
+  --bg-topbar: rgba(255, 255, 255, 0.88);
+  --bg-sidebar: #0c2244;
+  --bg-card: rgba(255, 255, 255, 0.94);
+  --bg-elevated: #eceaff;
+
+  --sidebar-border: rgba(205, 217, 239, 0.14);
+  --sidebar-foreground: #f8fafc;
+  --sidebar-muted: #9eafd1;
+  --sidebar-hover: rgba(36, 69, 118, 0.55);
+  --sidebar-active: #244576;
+
+  --border-subtle: #dfe5f1;
+  --border-active: rgba(81, 65, 206, 0.44);
+
+  --accent-primary: #5141ce;
+  --accent-secondary: #6053df;
+  --accent-cyan: #0891b2;
+  --accent-soft: #eceaff;
+  --accent-foreground: #ffffff;
+
+  --status-success: #15803d;
+  --status-warning: #b45309;
+  --status-error: #dc2626;
+  --status-info: #2563eb;
+
+  --text-primary: #151d33;
+  --text-secondary: #41506b;
+  --text-muted: #53617a;
+
+  --gradient-ambient:
+    radial-gradient(ellipse 58% 380px at 80% 0%, rgba(215, 212, 255, 0.6), transparent 95%),
+    radial-gradient(ellipse 50% 520px at 4% 46%, rgba(204, 236, 248, 0.6), transparent 90%);
+  --gradient-hero:
+    radial-gradient(ellipse 64% 340px at 88% 0%, rgba(215, 212, 255, 0.45), transparent 85%),
+    radial-gradient(ellipse 52% 320px at 8% 35%, rgba(204, 236, 248, 0.4), transparent 85%);
+  --gradient-brand: linear-gradient(135deg, #5141ce 0%, #0891b2 100%);
+
+  --shadow-card: 0 6px 24px rgba(25, 43, 96, 0.06);
+  --shadow-elevated: 0 12px 32px rgba(25, 43, 96, 0.12), 0 0 0 1px rgba(223, 229, 241, 0.9);
+  --shadow-glow: 0 8px 24px -8px rgba(81, 65, 206, 0.35);
+}
+
+[data-theme="midnight-aurora"],
+.midnight-aurora {
+  color-scheme: dark;
+
+  --bg-canvas: #080f26;
+  --bg-secondary: #0d1632;
+  --bg-topbar: rgba(11, 18, 40, 0.88);
+  --bg-sidebar: #070d20;
+  --bg-card: rgba(17, 29, 59, 0.96);
+  --bg-elevated: #18274d;
+
+  --sidebar-border: #23335e;
+  --sidebar-foreground: #f4f6ff;
+  --sidebar-muted: #98aad0;
+  --sidebar-hover: rgba(40, 50, 105, 0.6);
+  --sidebar-active: #283269;
+
+  --border-subtle: #304373;
+  --border-active: rgba(181, 171, 255, 0.52);
+
+  --accent-primary: #6053df;
+  --accent-secondary: #b5abff;
+  --accent-cyan: #22d3ee;
+  --accent-soft: #283269;
+  --accent-foreground: #ffffff;
+
+  --status-success: #22c55e;
+  --status-warning: #f59e0b;
+  --status-error: #ef4444;
+  --status-info: #3b82f6;
+
+  --text-primary: #f4f6ff;
+  --text-secondary: #d4def2;
+  --text-muted: #b6c4df;
+
+  --gradient-ambient:
+    radial-gradient(ellipse 58% 380px at 80% 0%, rgba(83, 43, 160, 0.6), transparent 95%),
+    radial-gradient(ellipse 50% 520px at 4% 46%, rgba(16, 79, 141, 0.53), transparent 90%);
+  --gradient-hero:
+    radial-gradient(850px 380px at 85% 0%, rgba(96, 83, 223, 0.18), transparent 65%),
+    radial-gradient(600px 320px at 15% 10%, rgba(34, 211, 238, 0.1), transparent 60%);
+  --gradient-brand: linear-gradient(135deg, #8b5cf6 0%, #22d3ee 100%);
+
+  --shadow-card: 0 8px 24px rgba(4, 8, 25, 0.27);
+  --shadow-elevated: 0 14px 34px rgba(4, 8, 25, 0.55), 0 0 0 1px rgba(48, 67, 115, 0.8);
+  --shadow-glow: 0 0 22px -6px rgba(96, 83, 223, 0.5);
+}
+
+[data-theme="obsidian-intelligence"],
+.obsidian-intelligence {
+  color-scheme: dark;
+
+  --bg-canvas: #101315;
+  --bg-secondary: #15191c;
+  --bg-topbar: rgba(16, 19, 21, 0.9);
+  --bg-sidebar: #131618;
+  --bg-card: #1b2022;
+  --bg-elevated: #22292b;
+
+  --sidebar-border: #2a3638;
+  --sidebar-foreground: #f4f9fa;
+  --sidebar-muted: #a2b9b7;
+  --sidebar-hover: rgba(31, 66, 61, 0.48);
+  --sidebar-active: #1f423d;
+
+  --border-subtle: #334445;
+  --border-active: rgba(97, 222, 188, 0.5);
+
+  --accent-primary: #0f766e;
+  --accent-secondary: #61debc;
+  --accent-cyan: #22d3ee;
+  --accent-soft: #1f423d;
+  --accent-foreground: #ffffff;
+
+  --status-success: #34d399;
+  --status-warning: #fbbf24;
+  --status-error: #f87171;
+  --status-info: #38bdf8;
+
+  --text-primary: #f4f9fa;
+  --text-secondary: #d7e3e2;
+  --text-muted: #bcd0cd;
+
+  --gradient-ambient:
+    radial-gradient(ellipse 58% 380px at 80% 0%, rgba(22, 71, 61, 0.44), transparent 95%),
+    radial-gradient(ellipse 50% 520px at 4% 46%, rgba(20, 49, 64, 0.31), transparent 90%);
+  --gradient-hero:
+    radial-gradient(850px 380px at 85% 0%, rgba(97, 222, 188, 0.1), transparent 65%),
+    radial-gradient(540px 280px at 15% 10%, rgba(34, 211, 238, 0.06), transparent 60%);
+  --gradient-brand: linear-gradient(135deg, #61debc 0%, #22d3ee 100%);
+
+  --shadow-card: none;
+  --shadow-elevated: 0 8px 24px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(51, 68, 69, 0.9);
+  --shadow-glow: 0 0 18px -6px rgba(97, 222, 188, 0.28);
+}
+
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --focus-ring: 0 0 0 2px var(--bg-canvas), 0 0 0 4px var(--accent-secondary);
+
+  --motion-fast: 150ms;
+  --motion-normal: 220ms;
+  --motion-slow: 300ms;
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --z-base: 0;
+  --z-sticky: 20;
+  --z-drawer: 40;
+  --z-modal: 50;
+  --z-popover: 60;
+  --z-toast: 70;
+}

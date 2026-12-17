@@ -1,0 +1,63 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python / Backend
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / Frontend
+frontend/node_modules/
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/coverage/
+.tsbuildinfo
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Local Databases, Career Memory & Storage
+*.db
+*.sqlite
+*.sqlite3
+chroma_data/
+backend/chroma_data/
+uploads/
+candidate_documents/
+generated_resumes/
+exports/
+logs/
+tmp/
+
+# Reference Assets, Internal Planning & Prompts
+References/
+references/
+MINI-Design/
+MINI-Design.zip
+docs/internal/
+*.planning.md
+prompts/
+internal_prompts/
+
+# Review Archives
+MINI_UI_Review.zip
+MINI_Premium_UI_Review.zip
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
